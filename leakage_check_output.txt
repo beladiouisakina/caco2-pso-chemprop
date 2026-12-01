@@ -1,0 +1,16 @@
+
+Shared test molecules: 181
+
+========== DATA LEAKAGE CHECK ==========
+ Folder  Training-Test Overlap  Validation-Test Overlap  Total Overlap
+      1                      0                        0              0
+      2                      0                        0              0
+      3                      0                        0              0
+      4                      0                        0              0
+      5                      0                        0              0
+========================================
+
+Visualisations saved successfully.
+PNG: test_set_independence_audit.png
+PDF: test_set_independence_audit.pdf
+CSV: overlap_results.csv

@@ -1,0 +1,8 @@
+runs/
+models/
+*.pt
+__pycache__/
+.idea/
+.DS_Store
+authors_run/models/
+authors_run/data/tdc_admet_group*/

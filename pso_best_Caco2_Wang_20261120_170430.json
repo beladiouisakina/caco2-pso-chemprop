@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "depth": 5,
+    "hidden_size": 2400,
+    "ffn_num_layers": 2,
+    "dropout": 0.25,
+    "max_lr": 0.002
+  },
+  "val_mae": 0.33513682672254785,
+  "tune_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}
